@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<title>Sensiz Olmuyor - Emirkan</title>
+<style>
+body{margin:0;font-family:Arial;background:#f9f9f9;}
+header{position:fixed;top:0;left:0;right:0;display:flex;align-items:center;background:white;padding:10px 20px;box-shadow:0 2px 5px rgba(0,0,0,0.1);z-index:1000;}
+.logo{height:60px;}
+.search{margin-left:20px;flex:1;}
+.search input{width:60%;padding:10px;font-size:16px;}
+.container{display:flex;padding:90px 20px 20px 20px;}
+.left{width:70%;margin-right:20px;}
+.right{width:30%;}
+video{width:100%;height:400px;border-radius:10px;background:#000;}
+.title{font-size:22px;margin-top:10px;font-weight:bold;}
+.stats{color:#666;margin-top:5px;}
+.channel{display:flex;align-items:center;margin-top:15px;}
+.channel img{width:40px;height:40px;border-radius:50%;margin-right:10px;}
+.buttons{margin-top:10px;}
+.buttons img{height:45px;}
+.comment{display:flex;margin-top:15px;}
+.comment img{width:40px;height:40px;border-radius:50%;margin-right:10px;}
+.comment span{color:gray;font-size:12px;margin-left:10px;}
+.comment-box div{margin-top:3px;}
+.videoSuggest{display:flex;margin-bottom:12px;cursor:pointer;}
+.videoSuggest img{width:150px;height:90px;margin-right:10px;border-radius:5px;}
+</style>
+</head>
+<body>
+
+<header>
+<img src="logo.png" class="logo">
+<div class="search">
+<input placeholder="Ara">
+</div>
+</header>
+
+<div class="container">
+
+<div class="left">
+<video controls>
+<source src="video.mp4" type="video/mp4">
+</video>
+
+<div class="title">Sensiz Olmuyor - Emirkan</div>
+<div class="stats">235.B görüntülenme • 2 ay önce</div>
+
+<div class="channel">
+<img src="kervan.jpeg">
+<div><b>Kervan Plakçılık Kasetçilik</b><br>215 B abone</div>
+</div>
+
+<div class="buttons">
+<img src="butonlar.png">
+</div>
+
+<h3>Yorumlar</h3>
+<div id="yorumlar">
+
+<!-- ÖRNEK BAŞLANGIÇ YORUMLARI -->
+<div class="comment">
+<img src="hasan.jpg">
+<div><b>hasanpeker23234123</b> <span>2 dk önce</span>
+<div>bu yaptığınız kandırmaca sizleri mahkemeye vereceğiz yasal tüm yollara başvuracağız</div></div>
+</div>
+
+<div class="comment">
+<img src="yavuz.jpg">
+<div><b>yavuztahmaz454564</b> <span>3 dk önce</span>
+<div>kesinmi kanka</div></div>
+</div>
+
+<div class="comment">
+<img src="ali.jpg">
+<div><b>alitahmaz5648543</b> <span>5 dk önce</span>
+<div>harbi laaan minüimmmm sözler aynı</div></div>
+</div>
+
+<script>
+let yorumlar=[
+["mehmet004389","2 dk önce","sabrinin golünden nasıl buraya geldim"],
+["exqalibur8821","5 dk önce","yorumlar videodan daha iyi"],
+["kanlıcanıngülü343","8 dk önce","abi biri bana buranın neresi olduğunu anlatsın"],
+["sivribamya774","12 dk önce","ben yanlışlıkla geldim ama yorumlar güzel"],
+["tostmakinesi343","18 dk önce","yorum okumaya gelenler +1"],
+["domatesreis777","2 saat önce","ben çay almaya gidiyorum birazdan gelirim"],
+["patateskrali555","3 saat önce","abi sabrinin golünü arıyordum"],
+["ucankofte991","4 saat önce","yorumlar ayrı bir film"],
+["kralcayci112","1 gün önce","buraya nasıl geldim"],
+["spagettibaba009","2 gün önce","yorumları okumaya geldim"],
+["leblebireis882","3 gün önce","bu video algoritma yüzünden önüme çıktı"],
+["caylakral744","4 gün önce","ben buraya yanlış geldim galiba"],
+["muzluayran998","5 gün önce","müzik güzel"],
+["kediustasi773","6 gün önce","kedim klavyeye bastı buraya geldim"],
+["tavukpilav343","1 hafta önce","yorumlar efsane"],
+["kebapustasi221","1 hafta önce","ben sabrinin golünü hala bulamadım"],
+["ayranadam111","2 hafta önce","video iyi ama yorumlar daha iyi"],
+["delimandalina447","2 hafta önce","buraya yorum okumaya geldim"],
+["karpuzbaba998","3 hafta önce","1 yıl sonra izleyenler burda mı"],
+["patatesreis223","1 ay önce","yorum yazmadan çıkmayalım"],
+["elmasbiber556","1 ay önce","benim internet dondu o yüzden yorum yazıyorum"],
+["turbohamsi889","1 ay önce","videoyu bırak yorum okuyorum"],
+["kralmidye113","1 ay önce","buraya yanlışlıkla geldim"],
+["kalemreis447","1 ay önce","çay içiyorum izlerken"],
+["ucanlahmacun552","2 ay önce","yorumlar ayrı evren"],
+["zurnareis998","2 ay önce","ben bunu neden izliyorum"],
+["pilavustasi774","2 ay önce","algoritma beni buraya getirdi"],
+["karadenizbaligi881","2 ay önce","yorumlar çok iyi"],
+["uykucureis333","2 ay önce","uykum geldi ama yorum yazdım"],
+["domatesyiyen77","2 ay önce","burası çok saçma ama güzel"],
+["sosisliadam442","2 ay önce","video bitmeden yorum yazdım"],
+["kahvesahibi998","2 ay önce","yorumlar patates gibi"],
+["biberlikral112","2 ay önce","ben hala buradayım"],
+["domateskral343","2 ay önce","yeni yorum geldi"],
+["muzluadam223","2 ay önce","ben burayı sevdim"],
+["ayransever556","2 ay önce","burası çok garip"],
+["cikolatasever88","2 ay önce","yorum yapmak iyidir"],
+["patatesadam221","2 ay önce","burada herkes sabırlı"],
+["karnibahar998","2 ay önce","ben de yorum yazdım"],
+["sosisustasi333","2 ay önce","yorumlar çılgın"],
+["muzluayran664","2 ay önce","çok güzel bir video"],
+["tavukadam556","2 ay önce","yorumlar harika"],
+["kraldomates112","2 ay önce","komik yorumlar buraya yazıldı"],
+["spagettireis998","2 ay önce","ben sabrinin golünü aradım"],
+["kabakadam221","2 ay önce","video harika"],
+["patateskral664","2 ay önce","yorumları seviyorum"],
+["domatesustasi774","2 ay önce","buraya yanlışlıkla geldim"],
+["biberreis889","2 ay önce","yorumlar çok saçma"],
+["karpuzsever556","2 ay önce","ben burayı çok sevdim"],
+["muzlikral998","2 ay önce","bu yorumlar eğlenceli"],
+["domatescikolatasever111","2 ay önce","çok güzel bir gün"],
+["karnibaharadam343","2 ay önce","yorumlar uzun"]];
+
+for(let i=0;i<yorumlar.length;i++){
+document.write(`
+<div class="comment">
+<img src="https://i.pravatar.cc/40?img=${i+1}">
+<div><b>${yorumlar[i][0]}</b> <span>${yorumlar[i][1]}</span>
+<div>${yorumlar[i][2]}</div>
+</div></div>
+`);
+}
+</script>
+
+</div>
+</div>
+
+<div class="right">
+<h3>Önerilen Videolar</h3>
+<div class="videoSuggest"><img src="tarkan.jpg"><div>Tarkan - Şımarık</div></div>
+<div class="videoSuggest"><img src="hakanpeker.jpg"><div>Hakan Peker - Karam</div></div>
+<div class="videoSuggest"><img src="iremderici.jpg"><div>İrem Derici - Kalbimin Tek Sahibine</div></div>
+<div class="videoSuggest"><img src="tarkan12.jpg"><div>Tarkan - Doyamadım</div></div>
+<div class="videoSuggest"><img src="hakanpeker1.jpg"><div>Hakan Altun - Gönül Yarasıdır</div></div>
+<div class="videoSuggest"><img src="iremderici1.jpg"><div>Halil Sezai - Kaldırdım</div></div>
+<div class="videoSuggest"><img src="cem.jpg"><div>Cem Yılmaz - Ne Oldu Yaram (Erşan Kuneri Soundtrack)</div></div>
+<div class="videoSuggest"><img src="hakanpeker2.jpg"><div>Volkan Konak - Haydarpaşa</div></div>
+<div class="videoSuggest"><img src="iremderici3.jpg"><div>Yıldız Tilbe - Delikanlım</div></div>
+<div class="videoSuggest"><img src="tarkan3.jpg"><div>Sagopa Kajmer - Hav Hav</div></div>
+</div>
+
+</div>
+
+</body>
+</html>https://prod.liveshare.vsengsaas.visualstudio.com/join?B23883B893281D8BD48650E2AF38CF2E2E8E
+</div>
+
+</div>
